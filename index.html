@@ -1,30 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sam Selvam P | Portfolio</title>
+  <title>Sam Selvam P | Business Analytics Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #10131d;
+      color: #f5f6fc;
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+    .wrap { width: min(1050px, calc(100% - 2.5rem)); margin: auto; }
+    header { border-bottom: 1px solid #34394e; }
+    nav, .links { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
+    nav { padding-block: 1rem; }
+    nav strong { margin-right: auto; }
+    a { color: #d2c9ff; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    .hero {
+      padding-block: clamp(3rem, 9vw, 7rem);
+      background: radial-gradient(ellipse at top right, #352955, transparent 70%);
+    }
+    .label { color: #d2c9ff; font-size: .875rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+    h1, h2, h3 { line-height: 1.12; margin: 0 0 .7rem; }
+    h1 { font-size: clamp(3rem, 9vw, 6.5rem); letter-spacing: -.06em; }
+    h2 { font-size: clamp(1.8rem, 4.5vw, 2.8rem); letter-spacing: -.035em; }
+    h3 { font-size: 1.2rem; }
+    p { color: #c6cadd; margin: .65rem 0; }
+    .intro { max-width: 54ch; font-size: 1.15rem; margin-bottom: 1.5rem; }
+    .button {
+      display: inline-block;
+      padding: .65rem 1rem;
+      border-radius: .55rem;
+      background: #d2c9ff;
+      color: #1a1430;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    main > .wrap > section { padding-block: 2.6rem; border-bottom: 1px solid #34394e; }
+    .feature { padding: clamp(1.25rem, 4vw, 2.5rem); background: #222639; border: 1px solid #3c4260; border-radius: 1rem; }
+    .feature p { max-width: 68ch; }
+    .role { display: grid; grid-template-columns: 13rem 1fr; gap: .5rem 1.5rem; padding: 1.2rem 0; border-bottom: 1px solid #34394e; }
+    .role:last-child { border-bottom: 0; padding-bottom: 0; }
+    .date { color: #d2c9ff; margin: 0; }
+    .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+    .tags li { padding: .35rem .75rem; border: 1px solid #515879; border-radius: 2rem; }
+    footer { padding-block: 2.4rem; }
+    @media (max-width: 650px) {
+      .role, .columns { grid-template-columns: 1fr; }
+      nav strong { width: 100%; }
+    }
+  </style>
 </head>
 <body>
-  <h1>Sam Selvam P</h1>
-  <p>MBA Candidate in Business Analytics at Alliance University</p>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <strong>Sam Selvam P</strong>
+      <a href="#project">Project</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-  <h2>Academic Project</h2>
-  <h3>AI-Based Demand Forecasting for New Product Launches</h3>
-  <p>I explored how AI-based forecasting can support product planning
-     using market trends, customer behavior, and historical sales data.</p>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="label">MBA Candidate · Business Analytics</p>
+        <h1>Sam Selvam P</h1>
+        <p class="intro">I’m pursuing an MBA at Alliance University. My internship experience spans B2B subscription sales and marketing, and my academic work explores how demand forecasting can inform product decisions.</p>
+        <div class="links">
+          <a class="button" href="#project">View my project</a>
+          <a class="button" href="https://www.linkedin.com/in/sam-selvam-p-a26a07265">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </section>
 
-  <h2>Internship Experience</h2>
-  <ul>
-    <li>Business Analyst Intern — Deal Squard</li>
-    <li>Sales and Marketing Intern — VSK Housing India</li>
-  </ul>
+    <div class="wrap">
+      <section id="project">
+        <article class="feature">
+          <p class="label">Academic project</p>
+          <h2>AI-Based Demand Forecasting for New Product Launches</h2>
+          <p>How can a team estimate demand before a new product has sales history of its own? I studied market trends, customer behavior, and historical sales data as forecasting inputs, then explored how AI-based techniques could support product planning.</p>
+        </article>
+      </section>
 
-  <h2>Skills</h2>
-  <p>Foundational knowledge of Excel, Power BI, SQL, and Python.</p>
+      <section id="experience">
+        <h2>Internship experience</h2>
+        <article class="role">
+          <p class="date">Apr–Jun 2026 · Remote</p>
+          <div>
+            <h3>Business Analyst Intern · Deal Squard</h3>
+            <p>Worked on subscription sales for a B2B digital platform and gained exposure to subscription-based business operations.</p>
+          </div>
+        </article>
+        <article class="role">
+          <p class="date">May 2024 · Coimbatore</p>
+          <div>
+            <h3>Sales and Marketing Intern · VSK Housing India</h3>
+            <p>Supported marketing launch activities and email campaigns, and gained exposure to retail staff training.</p>
+          </div>
+        </article>
+      </section>
 
-  <p><a href="https://www.linkedin.com/in/sam-selvam-p-a26a07265">
-    Connect on LinkedIn
-  </a></p>
+      <section class="columns">
+        <div>
+          <h2>Education</h2>
+          <p><strong>MBA in Business Analytics</strong><br>Alliance University · Expected 2027</p>
+          <p><strong>B.Com in Computer Application</strong><br>Sri Krishna Arts and Science College · 2023–2025</p>
+        </div>
+        <div>
+          <h2>Skills</h2>
+          <p>Foundational knowledge</p>
+          <ul class="tags"><li>Excel</li><li>Power BI</li><li>SQL</li><li>Python</li></ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="contact" class="wrap">
+    <h2>Get in touch</h2>
+    <div class="links">
+      <a href="mailto:samselvamp@gmail.com">Email me</a>
+      <a href="https://www.linkedin.com/in/sam-selvam-p-a26a07265">LinkedIn</a>
+    </div>
+  </footer>
 </body>
 </html>
